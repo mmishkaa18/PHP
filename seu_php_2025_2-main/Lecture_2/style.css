@@ -1,0 +1,84 @@
+ body, html {
+      height: 100%;
+      margin: 0;
+      background: #f0f4f8;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #2c3e50;
+    }
+    .center-box {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      max-width: 480px;
+      width: 90%;
+      padding: 30px 40px;
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgb(44 62 80 / 0.1);
+      text-align: center;
+      transition: box-shadow 0.3s ease;
+    }
+    .center-box:hover {
+      box-shadow: 0 12px 36px rgb(44 62 80 / 0.15);
+    }
+    h1 {
+      font-weight: 700;
+      font-size: 1.8rem;
+      margin-bottom: 2rem;
+      color: #34495e;
+    }
+    form label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      color: #7f8c8d;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-size: 0.85rem;
+    }
+    form .form-control {
+      margin: 0 auto 1.5rem auto;
+      max-width: 320px;
+      display: block;
+      padding: 12px 15px;
+      font-size: 1rem;
+      border: 2px solid #d1d8e0;
+      border-radius: 12px;
+      background-color: #f9fbfd;
+      color: #34495e;
+      transition: border-color 0.3s ease, box-shadow 0.3s ease;
+      text-align: left;
+      box-shadow: none;
+    }
+    form .form-control::placeholder {
+      color: #b0bec5;
+      font-style: italic;
+    }
+    form .form-control:focus {
+      border-color: #27ae60;
+      outline: none;
+      box-shadow: 0 0 8px 0 rgba(39, 174, 96, 0.4);
+      background-color: #ffffff;
+    }
+    button.btn {
+      max-width: 320px;
+      margin: 1.5rem auto 0 auto;
+      display: block;
+      padding: 14px 0;
+      font-weight: 700;
+      font-size: 1.2rem;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+      border: none;
+      color: #fff;
+      box-shadow: 0 6px 15px rgb(39 174 96 / 0.6);
+      transition: background 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+    button.btn:hover {
+      background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+      box-shadow: 0 8px 20px rgb(46 204 113 / 0.8);
+    }
+ 
+
